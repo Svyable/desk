@@ -63,6 +63,7 @@ The canonical title, author, drafting status, chapter count, and manuscript cont
 - [Hallucinations](https://svyable.github.io/desk/books/hallucinations/README.md)
 - [Ideas From The Future & Other Odd Things In My Head](https://svyable.github.io/desk/books/ideas-from-the-future-and-other-odd-things-in-my-head/README.md)
 - [Imenent](https://svyable.github.io/desk/books/imenent/README.md)
+- [Insuring Uncertainty](https://svyable.github.io/desk/books/insuring-uncertainty/README.md)
 - [Intelligence State](https://svyable.github.io/desk/books/intelligence-state/README.md)
 - [Keep Cooking](https://svyable.github.io/desk/books/keep-cooking/README.md)
 - [Learning To Search](https://svyable.github.io/desk/books/learning-to-search/README.md)
