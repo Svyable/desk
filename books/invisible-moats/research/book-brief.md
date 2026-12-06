@@ -130,6 +130,8 @@ Not by blocking rivals, but by forcing them to reproduce many complementary capa
 **18. No Opponent**  
 Return to the customer. The goal is not a world without competitors; it is a decision in which no alternative is equivalent on the dimensions that matter most.
 
+See [case-evidence-ledger.md](case-evidence-ledger.md) for the developing claim-by-claim evidence, rival explanations, quantitative baselines and open tests.
+
 ## Case map
 
 Core candidates, subject to research:
