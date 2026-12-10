@@ -26,6 +26,7 @@ Movie and television projects live under `screenplays/`. Fountain (`.fountain`) 
 
 The canonical title, author, drafting status, chapter count, and manuscript contents for each project live in that book's README.
 
+- [A Nation in Their Wake](https://svyable.github.io/desk/books/a-nation-in-their-wake/README.md)
 - [Abdicating Intelligence](https://svyable.github.io/desk/books/abdicating-intelligence/README.md)
 - [Adaptation Debt](https://svyable.github.io/desk/books/adaptation-debt/README.md)
 - [Adjacency](https://svyable.github.io/desk/books/adjacency/README.md)
